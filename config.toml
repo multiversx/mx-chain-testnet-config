@@ -1078,8 +1078,8 @@ ConsensusConfigsByEpoch = [
     Hash = "40cd572870433c1a455c61b8bfc71ea16fdfb5a165c34aaa1cf9622e0a0e3217"
 
 [Hardfork]
-    EnableTrigger = true
-    EnableTriggerFromP2P = true
+    EnableTrigger = false
+    EnableTriggerFromP2P = false
     PublicKeyToListenFrom = "d6d32e28f2df244624eeaccf5e08f7a6c617a6c948e4a42e19c1b6f68ea0c77eba3ee10501e179f788455d7e77c3cf082bc9a7a4fa8f136a25497189a37d10bc6826cc3ed5da714f6c931bce5af271e5d558e3b8142ad1e367fd95a4c7f88c11"
     CloseAfterExportInMinutes = 10000
     AfterHardFork = false
